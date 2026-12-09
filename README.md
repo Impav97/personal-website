@@ -1,4 +1,4 @@
-# Nick Oliver's Personal Website
+# Nick's Personal Website
 
 A simple responsive personal website made with HTML, CSS, and JavaScript.
 
