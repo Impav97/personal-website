@@ -1,6 +1,6 @@
-# Nick's Personal Website
+# Nick & Sammycat IT Services
 
-A simple responsive personal website made with HTML, CSS, and JavaScript.
+A responsive landing page for Nick's contract IT support and website update services, with Sammy featured as the helpful office cat.
 
 ## Preview locally
 Open `index.html` in your browser.
@@ -13,4 +13,4 @@ Open `index.html` in your browser.
 5. Your site should become available at `https://YOUR-USERNAME.github.io/personal-website/` after deployment.
 
 ## Customize
-Edit the About and Projects sections in `index.html`. Replace the generic GitHub link with your own profile and add a contact method if you want one public.
+Update the contact details in the contact section of `index.html` before publishing so clients know how to reach you.
